@@ -324,5 +324,10 @@ pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python,macos,vscode,pycharm
 
+
+# Work directory for intermediate files
 work/
+# Model directory for trained models
 model/*.pkl
+# Generated data
+data/products_cleaned.csv
